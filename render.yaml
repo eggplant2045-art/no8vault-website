@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: no8vault-website
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
